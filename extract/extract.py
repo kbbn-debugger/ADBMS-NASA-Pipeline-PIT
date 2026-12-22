@@ -1,10 +1,3 @@
-"""
-MEMBER 1 - EXTRACT
-NASA JPL APIs -> data/bronze (raw data, everything is still text)
-
-Run: python extract/extract.py
-Files that are already downloaded are skipped. Delete one to download it again.
-"""
 import json
 import os
 import tempfile
