@@ -11,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 BRONZE = HERE.parent / "data" / "bronze"
 JPL = "https://ssd-api.jpl.nasa.gov/"
 
-# 2 years only, nothing from 2026
+
 START_DATE = "2024-01-01"
 END_DATE = "2025-12-31T23:59:59"
 
