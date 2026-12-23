@@ -15,17 +15,6 @@ streamlit run dashboard/app.py
 
 The `data` folder is included, so each part can run alone without running the ones before it.
 
-## Parts
-
-| Part | Folder | Reads | Writes |
-|---|---|---|---|
-| Member 1: Extract and diagrams | `extract/` | NASA API, old CSV | `data/bronze` |
-| Member 2: Transform | `transform/` | `data/bronze` | `data/silver`, `data/gold` |
-| Member 3: Dashboard | `dashboard/` | `data/gold` | - |
-
-No folder imports code from another folder. They only share the parquet files,
-so tell the others before you rename a column.
-
 The ERD and process diagrams are in `extract/pipeline_diagrams.ipynb`.
 
 ## Data sources
