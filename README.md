@@ -1,3 +1,7 @@
+Kevin Lloyd Baul
+Jason Rey de Guia
+Nur Ivan Gadiane
+
 # ADBMS NASA Pipeline PIT
 
 ETL pipeline of asteroids that passed near Earth from January 1, 2024 to December 31, 2025.
@@ -26,8 +30,6 @@ The ERD and process diagrams are in `extract/pipeline_diagrams.ipynb`.
 | [Sentry](https://ssd-api.jpl.nasa.gov/doc/sentry.html) | chance of future impact |
 | [SBDB](https://ssd-api.jpl.nasa.gov/doc/sbdb.html) | current name of renamed asteroids |
 | `extract/old_asteroid_data.csv` | our old NeoWs data (January to February 2024) |
-
-No API key is needed. Requests are sent one at a time, and downloaded files are not requested again.
 
 ## Limits of the data
 
